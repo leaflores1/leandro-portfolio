@@ -11,6 +11,7 @@
   --bg-2: #1e293b;        /* gris muy oscuro */
   --fg: #ffffff;          /* blanco */
   --muted: #cbd5e1;       /* gris claro */
+ --azul: #1369f5;
   --primary: #3b82f6;     /* azul eléctrico */
   --accent: #8b5cf6;      /* violeta */
 }
@@ -28,9 +29,9 @@ body {
   @apply antialiased font-sans;
   color: var(--fg);
   background:
-    radial-gradient(1200px 600px at 10% -10%, #1e293b55, transparent 60%),
-    radial-gradient(900px 500px at 110% 10%, #8b5cf622, transparent 60%),
-    linear-gradient(180deg, #0f172a 0%, #0b1221 100%);
+    radial-gradient(40% -20%, #1e293b55, transparent 60%),
+    radial-gradient(90% 40%, #8b5cf622, transparent 60%),
+    linear-gradient(80deg, #0f172a 0%, #0b1221 0%);
   background-color: var(--bg);
 }
 
@@ -51,6 +52,13 @@ a:hover {
   border-radius: 1rem;
 }
 
+.glass-micarrera {
+  background: linear-gradient(180deg, rgba(30,41,59,.6), rgba(15,23,42,.6),transparent 0%);
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(148,163,184,.12);
+  border-radius: 1rem;
+}
 /* ====== Flip Card ====== */
 .flip {
   perspective: 1200px;
@@ -80,3 +88,4 @@ a:hover {
 .container-page {
   @apply mx-auto max-w-6xl px-4;
 }
+
